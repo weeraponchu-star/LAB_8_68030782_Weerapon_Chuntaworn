@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>หน้าแรกของเว็บไซต์</title>
+{% endblock %}
+
+{% block content %}
+<style>
+    /* ปรับแต่งเฉพาะส่วนเนื้อหา */
+    .container-content {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .main-title {
+        color: #6a0dad;
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    .card {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px; /* เพิ่มความโค้งมนให้ดูทันสมัย */
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+        margin-top: 0;
+        border-bottom: 2px solid #f0f0f0;
+        padding-bottom: 10px;
+        color: #444;
+    }
+
+    .card-body {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        margin-top: 15px;
+    }
+
+    .card-body img {
+        width: 300px;
+        height: 180px;
+        object-fit: cover; /* ป้องกันภาพเบี้ยว */
+        border-radius: 6px;
+    }
+
+    .card-body p {
+        flex: 1;
+        margin: 0;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    .map-section {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 20px;
+        margin-top: 30px;
+    }
+
+    .map-container {
+        border-radius: 6px;
+        overflow: hidden; /* เพื่อให้ขอบโค้งทำงานกับ iframe */
+        border: 1px solid #eee;
+        margin-top: 15px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .card-body {
+            flex-direction: column;
+        }
+        .card-body img {
+            width: 100%;
+            height: auto;
+        }
+    }
+</style>
+
+<div class="container-content">
+    <header>
+        <h1 class="main-title">ยินดีต้อนรับเข้าสู่รายวิชา ICT12367 การใช้กรอบงานสำหรับการพัฒนาเว็บแอปพลิเคชันเพื่อความมั่นคงปลอดภัย</h1>
+    </header>
+
+    <section class="content-section">
+    <div class="card">
+        <h3>สินค้า</h3>
+        <div class="card-body">
+            <img src="https://picsum.photos/id/160/300/180" alt="Product Image">
+            <p>พบกับอุปกรณ์เทคโนโลยีที่ผ่านการตรวจสอบมาตรฐานความปลอดภัยไซเบอร์ มั่นใจได้ในทุกการเชื่อมต่อและการใช้งานในระดับองค์กร</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>บริการ</h3>
+        <div class="card-body">
+            <img src="https://picsum.photos/id/180/300/180" alt="Service Image">
+            <p>บริการให้คำปรึกษาและติดตั้งกรอบงาน (Framework) สำหรับการพัฒนาเว็บแอปพลิเคชัน โดยเน้นการป้องกันช่องโหว่ตามมาตรฐาน OWASP Top 10</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>เกี่ยวกับเรา</h3>
+        <div class="card-body">
+            <img src="https://picsum.photos/id/20/300/180" alt="About Us Image">
+            <p>เราคือทีมผู้เชี่ยวชาญด้าน ICT ที่มุ่งมั่นพัฒนาโซลูชันซอฟต์แวร์ให้มีความปลอดภัยสูง เพื่อสร้างสภาพแวดล้อมดิจิทัลที่น่าเชื่อถือสำหรับทุกคน</p>
+        </div>
+    </div>
+</section>
+
+    <section class="map-section">
+        <h3>แสดงแผนที่ใน Google Map</h3>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5509!2d100.5231!3d13.7367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQ0JzEyLjYiTiAxMDDCsDMxJzIzLjEiRQ!5e0!3m2!1sth!2sth!4v123456789" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+</div>
+{% endblock %}
